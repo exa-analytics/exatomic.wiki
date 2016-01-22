@@ -26,7 +26,7 @@ What about:
 | two            | public    | TwoBody        | DataFrame  | two     | frame        | distance, bond, symbols  |
 | two_sc         | private   | SuperTwo       | DataFrame  | stwo    | frame        | distance, bond, symbols  |
 | atomtwo        | private   | AtomTwo        | ManyToMany | -       | atom, two    | -                        |
-| atom_sc_two_sc | private   | SuperAtomTwo   | ManyToMany | -       | satom, stwo  | -                        |
+| atom_sctwo_sc  | private   | SuperAtomTwo   | ManyToMany | -       | satom, stwo  | -                        |
 | orbital        | public    | Orbital        | DataFrame  | orbital | frame        | occupation, energy       |
 
 
