@@ -8,7 +8,7 @@ The atomic universe contains numerous data frames of potentially related informa
 | superatom    | private   | SuperAtom      | DataFrame  | satom   | frame, atom  | x, y, z, symbol          |
 | vizatom      | private   | VizAtom        | Updater    | atom    | -            | x, y, z                  |
 | two          | public    | TwoBody        | DataFrame  | two     | frame        | distance, bond, symbols  |
-| supertwo     | private   | SuperTwo       | DataFrame  | stwo    | -            | distance, bond, symbols  |
+| supertwo     | private   | SuperTwo       | DataFrame  | stwo    | frame        | distance, bond, symbols  |
 | atomtwo      | private   | AtomTwo        | ManyToMany | -       | atom, two    | -                        |
 | satomstwo    | private   | SAtomSTwo      | ManyToMany | -       | satom, stwo  | -                        |
 | orbital      | public    | Orbital        | DataFrame  | orbital | frame        | occupation, energy       |
