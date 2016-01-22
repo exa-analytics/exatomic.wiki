@@ -4,7 +4,11 @@ The atomic universe contains numerous data frames of potentially related informa
 |:------------:|:---------:|:--------------:|:----------:|:-------:|:------------:|:------------------------:|
 | frame        | public    | Frame          | DataFrame  | frame   | -            | atom_count               |
 | atom         | public    | Atom           | DataFrame  | atom    | frame        | x, y, z, symbol, label   |
+| unitatom     | private   | UnitAtom       | Updater    | atom    | -            | x, y, z                  |
+| superatom    | private   | SuperAtom      | DataFrame  | satom   | frame, atom  | x, y, z, symbol          |
+| vizatom      | private   | VizAtom        | Updater    | atom    | -            | x, y, z                  |
 | two          | public    | TwoBody        | DataFrame  | two     | frame        | distance, bond, symbols  |
+| supertwo     | private   | SuperTwo       | DataFrame  | stwo    | -            | distance, bond, symbols  |
 | _atomtwo     | private   | AtomTwo        | ManyToMany | -       | atom, two    | -                        |
 | orbital      | public    | Orbital        | DataFrame  | orbital | frame        | occupation, energy       |
  
