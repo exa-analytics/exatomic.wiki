@@ -10,8 +10,8 @@ The atomic universe contains numerous data frames of potentially related informa
 | two          | public    | TwoBody        | DataFrame  | two     | frame        | distance, bond, symbols  |
 | supertwo     | private   | SuperTwo       | DataFrame  | stwo    | -            | distance, bond, symbols  |
 | atomtwo      | private   | AtomTwo        | ManyToMany | -       | atom, two    | -                        |
+| satomstwo    | private   | SAtomSTwo      | ManyToMany | -       | satom, stwo  | -                        |
 | orbital      | public    | Orbital        | DataFrame  | orbital | frame        | occupation, energy       |
- 
-All the atomic.Universe properties' classes are of type exa.DataFrame and should be the data frames of interest in an atomic universe. The following data frames will be primarily private API used under the covers for computation and relational information between public data frames.
+
 
 
