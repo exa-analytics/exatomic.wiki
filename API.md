@@ -16,17 +16,19 @@ The atomic universe contains numerous data frames of potentially related informa
 
 What about:
 
-| Concept        | utility   | class          | type       | index   | foreign keys |  attributes              |
-|:--------------:|:---------:|:--------------:|:----------:|:-------:|:------------:|:------------------------:|
-| frame          | public    | Frame          | DataFrame  | frame   | -            | atom_count               |
-| atom           | public    | Atom           | DataFrame  | atom    | frame        | x, y, z, symbol, label   |
-| atom_unit      | private   | UnitAtom       | Updater    | atom    | -            | x, y, z                  |
-| atom_sc        | private   | SuperAtom      | DataFrame  | satom   | frame, atom  | x, y, z, symbol          |
-| atom_viz       | private   | VizAtom        | Updater    | atom    | -            | x, y, z                  |
-| two            | public    | TwoBody        | DataFrame  | two     | frame        | distance, bond, symbols  |
-| two_sc         | private   | SuperTwo       | DataFrame  | stwo    | frame        | distance, bond, symbols  |
-| atomtwo        | private   | AtomTwo        | ManyToMany | -       | atom, two    | -                        |
-| atom_sctwo_sc  | private   | SuperAtomTwo   | ManyToMany | -       | satom, stwo  | -                        |
-| orbital        | public    | Orbital        | DataFrame  | orbital | frame        | occupation, energy       |
+| Concept        | utility   | class             | type       | index   | foreign keys  |  attributes              |
+|:--------------:|:---------:|:-----------------:|:----------:|:-------:|:-------------:|:------------------------:|
+| frame          | public    | Frame             | DataFrame  | frame   | -             | atom_count               |
+| atom           | public    | Atom              | DataFrame  | atom    | frame         | x, y, z, symbol, label   |
+| unit_atom      | private   | UnitAtom          | Updater    | atom    | -             | x, y, z                  |
+| prj_atom       | private   | ProjectedAtom     | DataFrame  | prjatom | frame, atom   | x, y, z, symbol          |
+| viz_atom       | private   | VizAtom           | Updater    | atom    | -             | x, y, z                  |
+| two            | public    | TwoBody           | DataFrame  | two     | frame         | distance, bond, symbols  |
+| prj_two        | private   | ProjectedTwo      | DataFrame  | prjtwo  | frame         | distance, bond, symbols  |
+| atomtwo        | private   | AtomTwo           | ManyToMany | -       | atom, two     | -                        |
+| prjatomtwo     | private   | SuperAtomTwo      | ManyToMany | -       | prjat, prjtwo | -                        |
+| orbital        | public    | Orbital           | DataFrame  | orbital | frame         | occupation, energy       |
+| molecule       | public    | Molecule          | DataFrame  | molecule| frame         | cx, cy, cz, mass, simple |
+| prj_molecule   | public    | ProjectedMolecule | DataFrame  | molecule| frame         | cx, cy, cz, mass, simple |
 
 
